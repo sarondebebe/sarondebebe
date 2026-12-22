@@ -1,0 +1,62 @@
+:root {
+  --bg: #fbfcfd;
+  --text: #17212b;
+  --muted: #586674;
+  --line: #d8dfe6;
+  --accent: #0b657a;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121a21;
+    --text: #e6ecf1;
+    --muted: #a1afbb;
+    --line: #2d3a45;
+    --accent: #6cc5d8;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  font: 1.0625rem/1.65 "Public Sans", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+a { color: var(--accent); text-underline-offset: 0.2em; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.skip { position: absolute; left: -999rem; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--bg); }
+header, nav, .actions { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; align-items: center; }
+header { justify-content: space-between; padding: 1.5rem 0; }
+header a { color: var(--text); text-decoration: none; }
+header a:hover { color: var(--accent); }
+.name { font-weight: 700; }
+.hero { padding: 5rem 0; }
+h1 { font-size: clamp(2rem, 6vw, 3.25rem); line-height: 1.15; letter-spacing: -0.02em; max-width: 20ch; }
+.hero p { margin-top: 1.5rem; color: var(--muted); }
+.button { background: var(--accent); color: var(--bg); padding: 0.6rem 1.1rem; border-radius: 4px; text-decoration: none; font-weight: 600; }
+section {
+  display: grid;
+  grid-template-columns: 11rem 1fr;
+  gap: 1.5rem;
+  padding: 3rem 0;
+  border-top: 1px solid var(--line);
+}
+h2 { font-size: 1.125rem; }
+h3 { font-size: 1.125rem; line-height: 1.4; }
+article + article { border-top: 1px solid var(--line); margin-top: 2rem; padding-top: 2rem; }
+.meta { color: var(--muted); font-size: 0.9375rem; }
+dl { display: grid; grid-template-columns: 9rem 1fr; gap: 0.75rem; }
+dt { font-weight: 600; }
+footer { border-top: 1px solid var(--line); padding: 2rem 0; color: var(--muted); font-size: 0.9375rem; }
+@media (max-width: 40rem) {
+  .hero { padding: 3rem 0; }
+  section, dl { grid-template-columns: 1fr; }
+  dl { gap: 0.25rem; }
+  dd { margin-bottom: 0.75rem; }
+}

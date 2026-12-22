@@ -1,16 +1,18 @@
-## Hi there 👋
+# Data analyst portfolio
 
-<!--
-**sarondebebe/sarondebebe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A static site (HTML and CSS only, no build step).
 
-Here are some ideas to get you started:
+## Personalize
+In `index.html`, replace:
+- Everything in [square brackets]
+- `YOUR_RESUME_GOOGLE_DOC_LINK` (in Google Docs: Share > General access > "Anyone with the link" > Viewer)
+- `YOUR_LINKEDIN_URL`, `YOUR_USERNAME`, `REPO_1` to `REPO_3`
+- `you@example.com`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Remove anything that doesn't apply to you.
+
+## Publish with GitHub Pages
+1. Create a public repository named `YOUR_USERNAME.github.io`.
+2. Choose "Add file" > "Upload files", add `index.html`, `style.css` and `README.md`, then commit.
+3. Open Settings > Pages. Set the source to "Deploy from a branch", branch `main`, folder `/ (root)`, and save.
+4. After a few minutes the site is live at `https://YOUR_USERNAME.github.io`.
